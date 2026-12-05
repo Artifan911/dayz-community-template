@@ -3,7 +3,7 @@ import { Config } from './src/lib/config.types';
 export const config: Config = {
   runtime: 'nodejs',
   themeColor: "#5789f6",
-  logoURL: "/images/logo.png",
+  logoURL: "public/front_logo.png",
   site: {
     url: "https://www.frontline.example/",
     title: "FrontLine Community",
