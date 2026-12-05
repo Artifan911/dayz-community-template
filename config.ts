@@ -5,8 +5,8 @@ export const config: Config = {
   themeColor: "#5789f6",
   logoURL: "/images/logo.png",
   site: {
-    url: "https://www.skvad.eu/",
-    title: "SKVAD Community",
+    url: "https://www.frontline.example/",
+    title: "FrontLine Community",
     twitter: {
       site: "@site",
       creator: "@creator",
@@ -14,97 +14,97 @@ export const config: Config = {
       images: [
         {
           url: "/images/marketing/banner.png",
-          alt: "Marketing Banner for SKVAD Community",
+          alt: "Маркетинговый баннер FrontLine Community",
         },
       ],
     },
   },
   pages: {
     home: {
-      title: "Home | SKVAD Community",
-      description: "Welcome to the SKVAD Community! We are a DayZ community that is dedicated to providing the best experience for our players. Join us today!",
+      title: "Главная | FrontLine Community",
+      description: "Добро пожаловать в сообщество FrontLine! Мы — сообщество DayZ, которое стремится обеспечить лучший игровой опыт для наших игроков. Присоединяйтесь к нам сегодня!",
       sections: {
         network: {
-          title: "Server Network",
-          description: "Our DayZ servers are hosted in Europe and are maintained by our dedicated team of developers and system administrators.",
+          title: "Серверная сеть",
+          description: "Наши серверы DayZ размещены в Европе и обслуживаются нашей командой разработчиков и системных администраторов.",
         },
         about: {
-          title: "About Us",
-          description: "We are a community of DayZ players who are passionate about the game and the experiences it provides. We strive to provide a safe and enjoyable environment for all players.",
+          title: "О нас",
+          description: "Мы — сообщество игроков DayZ, которым нравится игра и опыт, который она даёт. Мы стремимся создать безопасную и приятную среду для всех игроков.",
           rows: {
             1: {
-              title: "Events",
-              description: "We host regular events and competitions for our players to participate in. These events are a great way to meet new people and have fun in the game.",
+              title: "События",
+              description: "Мы регулярно проводим события и соревнования для наших игроков. Это отличный способ познакомиться с новыми людьми и весело провести время в игре.",
               image: {
                 url: "/images/about/events.jpg",
-                alt: "Events Image",
+                alt: "Изображение событий",
               },
             },
             2: {
-              title: "Community",
-              description: "We believe that a strong community is the key to a successful server. We work hard to foster a positive and inclusive community for all players.",
+              title: "Сообщество",
+              description: "Мы верим, что сильное сообщество — залог успешного сервера. Мы усердно работаем над созданием позитивного и инклюзивного сообщества для всех игроков.",
               image: {
                 url: "/images/about/community.jpg",
-                alt: "Community Image",
+                alt: "Изображение сообщества",
               },
             },
             3: {
-              title: "Development",
-              description: "Our team of developers are constantly working to improve the server and add new features. We welcome feedback and suggestions from our players.",
+              title: "Разработка",
+              description: "Наша команда разработчиков постоянно улучшает сервер и добавляет новые функции. Мы приветствуем обратную связь и предложения от игроков.",
               image: {
                 url: "/images/about/development.png",
-                alt: "Development Image",
+                alt: "Изображение разработки",
               },
             },
           },
         },
         leaderboard: {
-          title: "Leaderboard",
-          description: "Check out the top players on our servers and see how you compare. Can you make it to the top of the leaderboard?",
+          title: "Таблица лидеров",
+          description: "Посмотрите лучших игроков на наших серверах и сравните свои результаты. Сможете ли вы подняться на вершину таблицы лидеров?",
         },
         contact: {
-          title: "Contact Us",
-          description: "If you have any questions or concerns, please don't hesitate to contact us through the following channels.",
+          title: "Связаться с нами",
+          description: "Если у вас есть вопросы или предложения, пожалуйста, свяжитесь с нами через следующие каналы.",
           links: {
-            'Discord': "https://discord.gg/skvad",
-            'Email': "mailto:info@skvad.eu",
+            'Discord': "https://discord.gg/frontline",
+            'Эл. почта': "mailto:info@frontline.example",
           },
         },
       },
     },
   },
   hero: {
-    title: "We listen, we learn, we deliver.",
-    description: "Our DayZ Community is built on the principles of transparency, integrity, and trust. We are committed to providing the best experience for our players. Wether you are a seasoned veteran or a new player, we have a place for you.",
+    title: "Мы слушаем, мы учимся, мы делаем.",
+    description: "Наше сообщество DayZ строится на принципах прозрачности, честности и доверия. Мы стремимся обеспечить лучший опыт для наших игроков. Независимо от того, вы опытный ветеран или новый игрок — у нас найдётся место для вас.",
     background: {
       color: 'rgb(51 65 85)',
       image: {
         url: "/images/hero.jpg",
-        alt: "Hero Image",
+        alt: "Главное изображение",
       },
     },
     cta: {
-      label: "Join us today!",
-      href: "https://discord.gg/mirasaki",
+      label: "Присоединяйтесь сегодня!",
+      href: "https://discord.gg/frontline",
     },
   },
   servers: [
     {
-      name: 'SKVAD EU1',
+      name: 'FrontLine Livonia #1',
       ipv4: '193.25.252.92',
       gamePort: 2302,
       steamQueryPort: 27016,
       cftoolsApiId: '7732f152-3b6b-4da5-9356-b43ebfef2012',
     },
     {
-      name: 'SKVAD EU2',
+      name: 'FrontLine Livonia #2',
       ipv4: '193.25.252.24',
       gamePort: 2302,
       steamQueryPort: 27016,
       cftoolsApiId: '40dfcdf1-2e38-4a86-8b36-f02e4c868bf5',
     },
     {
-      name: 'SKVAD EU3',
+      name: 'FrontLine Livonia #3',
       ipv4: '193.25.252.24',
       gamePort: 2402,
       steamQueryPort: 27017,
@@ -121,40 +121,200 @@ export const config: Config = {
     },
   },
   footer: {
-    trademarkNotice: "The DayZ logo is a registered trademark of Bohemia Interactive a.s. SKVAD is not affiliated with Bohemia Interactive a.s. or DayZ. All other trademarks are the property of their respective owners.",
-    brandingName: "SKVAD Community",
+    trademarkNotice: "Логотип DayZ является зарегистрированным товарным знаком Bohemia Interactive a.s. FrontLine не связан с Bohemia Interactive a.s. или DayZ. Все остальные товарные знаки являются собственностью их respective владельцев.",
+    brandingName: "FrontLine Community",
     brandingURL: '/',
     initialCopyrightYear: 2021,
-    copyrightBrandName: "SKVAD",
+    copyrightBrandName: "FrontLine",
     copyrightBrandUrl: '/',
     links: [
       {
         url: '#',
-        label: 'About',
+        label: 'О нас',
       },
       {
         url: '#',
-        label: 'Meet the Team',
+        label: 'Команда',
       },
       {
         url: '#',
-        label: 'Campaigns',
+        label: 'Кампании',
       },
       {
         url: '#',
-        label: 'Blog',
+        label: 'Блог',
       },
       {
         url: '#',
-        label: 'Affiliate Program',
+        label: 'Партнёрская программа',
       },
       {
         url: '#',
-        label: 'FAQs',
+        label: 'FAQ',
       },
       {
         url: '#',
-        label: 'Contact',
+        label: 'Контакты',
+      },
+    ],
+  },
+};import { Config } from './src/lib/config.types';
+
+export const config: Config = {
+  runtime: 'nodejs',
+  themeColor: "#5789f6",
+  logoURL: "/images/logo.png",
+  site: {
+    url: "https://www.frontline.example/",
+    title: "FrontLine Community",
+    twitter: {
+      site: "@site",
+      creator: "@creator",
+      card: "summary_large_image",
+      images: [
+        {
+          url: "/images/marketing/banner.png",
+          alt: "Маркетинговый баннер FrontLine Community",
+        },
+      ],
+    },
+  },
+  pages: {
+    home: {
+      title: "Главная | FrontLine Community",
+      description: "Добро пожаловать в сообщество FrontLine! Мы — сообщество DayZ, которое стремится обеспечить лучший игровой опыт для наших игроков. Присоединяйтесь к нам сегодня!",
+      sections: {
+        network: {
+          title: "Серверная сеть",
+          description: "Наши серверы DayZ размещены в Европе и обслуживаются нашей командой разработчиков и системных администраторов.",
+        },
+        about: {
+          title: "О нас",
+          description: "Мы — сообщество игроков DayZ, которым нравится игра и опыт, который она даёт. Мы стремимся создать безопасную и приятную среду для всех игроков.",
+          rows: {
+            1: {
+              title: "События",
+              description: "Мы регулярно проводим события и соревнования для наших игроков. Это отличный способ познакомиться с новыми людьми и весело провести время в игре.",
+              image: {
+                url: "/images/about/events.jpg",
+                alt: "Изображение событий",
+              },
+            },
+            2: {
+              title: "Сообщество",
+              description: "Мы верим, что сильное сообщество — залог успешного сервера. Мы усердно работаем над созданием позитивного и инклюзивного сообщества для всех игроков.",
+              image: {
+                url: "/images/about/community.jpg",
+                alt: "Изображение сообщества",
+              },
+            },
+            3: {
+              title: "Разработка",
+              description: "Наша команда разработчиков постоянно улучшает сервер и добавляет новые функции. Мы приветствуем обратную связь и предложения от игроков.",
+              image: {
+                url: "/images/about/development.png",
+                alt: "Изображение разработки",
+              },
+            },
+          },
+        },
+        leaderboard: {
+          title: "Таблица лидеров",
+          description: "Посмотрите лучших игроков на наших серверах и сравните свои результаты. Сможете ли вы подняться на вершину таблицы лидеров?",
+        },
+        contact: {
+          title: "Связаться с нами",
+          description: "Если у вас есть вопросы или предложения, пожалуйста, свяжитесь с нами через следующие каналы.",
+          links: {
+            'Discord': "https://discord.gg/frontline",
+            'Эл. почта': "mailto:info@frontline.example",
+          },
+        },
+      },
+    },
+  },
+  hero: {
+    title: "Мы слушаем, мы учимся, мы делаем.",
+    description: "Наше сообщество DayZ строится на принципах прозрачности, честности и доверия. Мы стремимся обеспечить лучший опыт для наших игроков. Независимо от того, вы опытный ветеран или новый игрок — у нас найдётся место для вас.",
+    background: {
+      color: 'rgb(51 65 85)',
+      image: {
+        url: "/images/hero.jpg",
+        alt: "Главное изображение",
+      },
+    },
+    cta: {
+      label: "Присоединяйтесь сегодня!",
+      href: "https://discord.gg/frontline",
+    },
+  },
+  servers: [
+    {
+      name: 'FrontLine Livonia #1',
+      ipv4: '193.25.252.92',
+      gamePort: 2302,
+      steamQueryPort: 27016,
+      cftoolsApiId: '7732f152-3b6b-4da5-9356-b43ebfef2012',
+    },
+    {
+      name: 'FrontLine Livonia #2',
+      ipv4: '193.25.252.24',
+      gamePort: 2302,
+      steamQueryPort: 27016,
+      cftoolsApiId: '40dfcdf1-2e38-4a86-8b36-f02e4c868bf5',
+    },
+    {
+      name: 'FrontLine Livonia #3',
+      ipv4: '193.25.252.24',
+      gamePort: 2402,
+      steamQueryPort: 27017,
+      cftoolsApiId: '16c3c8d1-9e15-4729-a541-8a578288e43d',
+    },
+  ],
+  cftools: {
+    leaderboard: {
+      enabled: true,
+      defaultSortValue: 'kills',
+      allowedSortValues: ['kills', 'deaths', 'kdratio', 'longest_kill', 'longest_shot', 'playtime', 'suicides'],
+      blacklistedCFToolsIds: [],
+      showAmount: 100,
+    },
+  },
+  footer: {
+    trademarkNotice: "Логотип DayZ является зарегистрированным товарным знаком Bohemia Interactive a.s. FrontLine не связан с Bohemia Interactive a.s. или DayZ. Все остальные товарные знаки являются собственностью их respective владельцев.",
+    brandingName: "FrontLine Community",
+    brandingURL: '/',
+    initialCopyrightYear: 2021,
+    copyrightBrandName: "FrontLine",
+    copyrightBrandUrl: '/',
+    links: [
+      {
+        url: '#',
+        label: 'О нас',
+      },
+      {
+        url: '#',
+        label: 'Команда',
+      },
+      {
+        url: '#',
+        label: 'Кампании',
+      },
+      {
+        url: '#',
+        label: 'Блог',
+      },
+      {
+        url: '#',
+        label: 'Партнёрская программа',
+      },
+      {
+        url: '#',
+        label: 'FAQ',
+      },
+      {
+        url: '#',
+        label: 'Контакты',
       },
     ],
   },
